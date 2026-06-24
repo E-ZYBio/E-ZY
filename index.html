@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="de">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>E-ZY | Official Links</title>
+    <meta name="description" content="Offizielle Bio-Seite von E-ZY mit Instagram, TikTok, YouTube, Spotify, Apple Music und aktuellen Releases.">
+    <meta property="og:title" content="E-ZY | Official Links">
+    <meta property="og:description" content="Instagram, TikTok, YouTube, Spotify, Apple Music und aktuelle Releases von E-ZY.">
+    <meta property="og:image" content="./assets/artist-spotify.jpg">
+    <meta property="og:type" content="website">
+    <meta name="theme-color" content="#090909">
+    <link rel="icon" href="./assets/artist-instagram.jpg">
+    <link rel="preload" href="./assets/artist-instagram.jpg" as="image">
+    <link rel="stylesheet" href="./styles.css">
+  </head>
+  <body>
+    <main class="bio-page" aria-label="E-ZY Bio Links">
+      <header class="artist-header">
+        <div class="header-backdrop" aria-hidden="true"></div>
+        <div class="artist-lockup">
+          <img id="artistPhoto" class="artist-photo" src="./assets/artist-instagram.jpg" alt="E-ZY">
+          <p class="artist-kicker" id="artistKicker">Official Account</p>
+          <h1 id="artistName">E-ZY</h1>
+          <p class="artist-tagline" id="artistTagline">Urban Latin | Reggaeton | Trap | Drill</p>
+        </div>
+      </header>
+
+      <section class="top-links" aria-label="Social Links">
+        <div class="social-grid" id="socialLinks"></div>
+      </section>
+
+      <section class="release-section" aria-labelledby="releaseTitle">
+        <div class="section-heading">
+          <p>Neue Musik</p>
+          <h2 id="releaseTitle">Latest Releases</h2>
+        </div>
+        <div class="release-list" id="releaseList"></div>
+      </section>
+
+      <section class="platform-section" aria-label="Musikplattformen">
+        <div class="platform-grid" id="platformLinks"></div>
+      </section>
+    </main>
+
+    <script src="./content.js"></script>
+    <script src="./script.js"></script>
+  </body>
+</html>
